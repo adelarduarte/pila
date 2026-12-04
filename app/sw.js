@@ -1,5 +1,5 @@
 /* Pila — service worker. Ao publicar uma versão nova, aumente VERSAO. */
-const VERSAO = 'pila-1.0.0';
+const VERSAO = 'pila-1.0.1';
 const ARQUIVOS = ['./', 'index.html', 'dexie.min.js', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png',
   'fonts/plex-400.woff2', 'fonts/plex-500.woff2', 'fonts/plex-600.woff2', 'fonts/grotesk-500.woff2', 'fonts/grotesk-600.woff2', 'fonts/grotesk-700.woff2'];
